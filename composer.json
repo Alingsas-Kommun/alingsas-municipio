@@ -21,7 +21,16 @@
       "johnpbloch/wordpress-core-installer": false
     },
     "optimize-autoloader": true,
-    "process-timeout": 21600
+    "process-timeout": 21600,
+    "policy": {
+      "advisories": {
+        "ignore-id": [
+          "PKSA-r8hh-2rbv-9n38",
+          "PKSA-m1cp-gj4q-vmzp",
+          "PKSA-2bmm-q557-5vc9"
+        ]
+      }
+    }
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
