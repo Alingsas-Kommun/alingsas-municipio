@@ -55,7 +55,7 @@
     "alingsas-kommun/vastsverige-events": "0.1.1",
     "considbrs-webdev/eslov-event-review": "dev-main",
     "considbrs-webdev/modularity-opening-hours": "1.1.0",
-    "considbrs-webdev/typesense-search": "dev-dev",
+    "considbrs-webdev/typesense-search": "dev-dev as 1.13.0",
     "helsingborg-stad/api-event-manager": "3.18.4"
   }
 }
